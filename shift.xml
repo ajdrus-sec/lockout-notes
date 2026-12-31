@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4740</EventID>
+      <TimeCreated SystemTime="2026-04-14T06:09:10.0000000Z"/>
+      <EventRecordID>581</EventRecordID>
+      <Computer>dc01.lab.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">line04</Data>
+      <Data Name="TargetDomainName">PACK-02</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4776</EventID>
+      <TimeCreated SystemTime="2026-04-14T06:09:05Z"/>
+      <EventRecordID>580</EventRecordID>
+      <Computer>dc01.lab.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">LINE04</Data>
+      <Data Name="Workstation">PACK-02</Data>
+      <Data Name="Status">0xc000006a</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4776</EventID>
+      <TimeCreated SystemTime="2026-04-14T06:08:05Z"/>
+      <EventRecordID>575</EventRecordID>
+      <Computer>dc01.lab.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">line04</Data>
+      <Data Name="Workstation">PACK-02</Data>
+      <Data Name="Status">0xC000006A</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4776</EventID>
+      <TimeCreated SystemTime="2026-04-14T06:09:12Z"/>
+      <EventRecordID>582</EventRecordID>
+      <Computer>dc01.lab.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">line04</Data>
+      <Data Name="Workstation">DESK-03</Data>
+      <Data Name="Status">0xc0000234</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4776</EventID>
+      <TimeCreated SystemTime="2026-04-14T05:42:11Z"/>
+      <EventRecordID>502</EventRecordID>
+      <Computer>dc01.lab.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">line04</Data>
+      <Data Name="Workstation">DESK-03</Data>
+      <Data Name="Status">0xc000006a</Data>
+    </EventData>
+  </Event>
+</Events>
