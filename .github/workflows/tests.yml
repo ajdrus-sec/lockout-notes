@@ -1,0 +1,18 @@
+name: Lockout tests
+on: push
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - name: Check the shorter lookback in the shift example
+        run: |
+          python3 lockout.py shift.xml --minutes 1 > /tmp/short.txt
+          grep -q 'bad password: 1$' /tmp/short.txt
